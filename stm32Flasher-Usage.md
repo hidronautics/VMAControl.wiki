@@ -1,5 +1,5 @@
 ![](https://github.com/hidronautics/VMAControl/blob/master/stm32Flasher/stm32Flasher.png )
-stm32Flasher/bin/release/stm32Flasher.exe
+### stm32Flasher/bin/release/stm32Flasher.exe
 * 1 - Открытие hex файла
 * 2 - Выбор номера платы драйвера (1-8) 
 * 3 - Запуск прошивки 
